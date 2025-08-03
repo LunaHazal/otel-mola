@@ -4,6 +4,7 @@ import PackageTabs from "@/components/package-tabs";
 import BookingSidebar from "@/components/booking-sidebar";
 import RoomSelectionModal from "@/components/room-selection-modal";
 import ReservationModal from "@/components/reservation-modal";
+import sinopHarborImg from "@/assets/MDOOQK1618432683_1754236687040.jpg";
 
 export default function Home() {
   const [isRoomModalOpen, setIsRoomModalOpen] = useState(false);
@@ -63,7 +64,7 @@ export default function Home() {
         <div 
           className="h-96 bg-cover bg-center bg-gray-300 relative"
           style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=600')"
+            backgroundImage: `url(${sinopHarborImg})`
           }}
         >
           <div className="absolute inset-0 bg-black bg-opacity-40"></div>
