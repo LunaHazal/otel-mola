@@ -17,6 +17,7 @@ This is a full-stack hotel reservation system for Sinop Mola Otel, a Turkish hot
 - ✓ Modified photo gallery to show single image per package (larger display)
 - ✓ All packages feature accurate pricing and detailed 5-day programs
 - ✓ Complete reservation system with room selection and guest management
+- ✓ Updated contact information with authentic Otel Mola details (address, phone, email)
 
 ## User Preferences
 

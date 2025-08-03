@@ -48,11 +48,11 @@ export default function Home() {
             <div className="flex items-center space-x-4">
               <div className="hidden md:flex items-center space-x-2 text-sm text-gray-600">
                 <Phone className="h-4 w-4 text-ocean" />
-                <span>+90 (368) 261 10 00</span>
+                <span>0368 261 18 14</span>
               </div>
               <div className="hidden md:flex items-center space-x-2 text-sm text-gray-600">
                 <Mail className="h-4 w-4 text-ocean" />
-                <span>info@sinopmolahotel.com</span>
+                <span>info@otelmola.com</span>
               </div>
             </div>
           </div>
@@ -143,9 +143,9 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">İletişim</h4>
               <div className="space-y-2 text-gray-300">
-                <p><i className="fas fa-map-marker-alt mr-2"></i>Sinop Merkez, Türkiye</p>
-                <p><Phone className="inline h-4 w-4 mr-2" />+90 (368) 261 10 00</p>
-                <p><Mail className="inline h-4 w-4 mr-2" />info@sinopmolahotel.com</p>
+                <p className="text-sm">Tersane Çarşısı, Balıkçı Barınağı Karşısı, No: 34 - Sinop</p>
+                <p><Phone className="inline h-4 w-4 mr-2" />0368 261 18 14</p>
+                <p><Mail className="inline h-4 w-4 mr-2" />info@otelmola.com</p>
               </div>
             </div>
             
