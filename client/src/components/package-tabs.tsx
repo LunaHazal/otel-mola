@@ -1,5 +1,6 @@
 import { Waves, Users, Utensils, Mountain, Palette, Bed } from "lucide-react";
 import { packages } from "@/lib/packages";
+import wellnessImg from "@/assets/2019-HAZIRANN-PARENDE__1754236839677.jpg";
 
 interface PackageTabsProps {
   currentPackage: string;
@@ -67,15 +68,12 @@ export default function PackageTabs({ currentPackage, onPackageChange, onSelectR
           </div>
 
           {/* Photo Gallery */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-            {currentPackageInfo.images.map((image, index) => (
-              <img
-                key={index}
-                src={image}
-                alt={`${currentPackageInfo.name} görsel ${index + 1}`}
-                className="rounded-lg shadow-md w-full h-48 object-cover"
-              />
-            ))}
+          <div className="mb-8">
+            <img
+              src={currentPackageInfo.id === 'wellness' ? wellnessImg : currentPackageInfo.images[0]}
+              alt={`${currentPackageInfo.name} görsel`}
+              className="rounded-lg shadow-md w-full h-64 object-cover"
+            />
           </div>
 
           {/* 5-Day Program */}

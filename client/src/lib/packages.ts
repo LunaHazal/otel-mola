@@ -20,9 +20,7 @@ export const packages: PackageInfo[] = [
     description: 'Beden ve zihin dengesini doğada bulun',
     icon: 'spa',
     images: [
-      'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
+      '@assets/2019-HAZIRANN-PARENDE__1754236839677.jpg'
     ],
     program: [
       {
@@ -88,9 +86,7 @@ export const packages: PackageInfo[] = [
     description: 'Çocuklar ve ebeveynler için özel deneyimler',
     icon: 'users',
     images: [
-      'https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1516627145497-ae4099d4e6d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
+      'https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
     ],
     program: [
       {
@@ -153,9 +149,7 @@ export const packages: PackageInfo[] = [
     description: 'Sinop\'un lezzetlerini keşfedin',
     icon: 'utensils',
     images: [
-      'https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
+      'https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
     ],
     program: [
       {
@@ -212,9 +206,7 @@ export const packages: PackageInfo[] = [
     description: 'Adrenalin dolu deneyimler sizi bekliyor',
     icon: 'mountain',
     images: [
-      'https://images.unsplash.com/photo-1522163182402-834f871fd851?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1502680390469-be75c86b636f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
+      'https://images.unsplash.com/photo-1522163182402-834f871fd851?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
     ],
     program: [
       {
@@ -271,9 +263,7 @@ export const packages: PackageInfo[] = [
     description: 'Yaratıcılığınızı doğada keşfedin',
     icon: 'palette',
     images: [
-      'https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600',
-      'https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
+      'https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600'
     ],
     program: [
       {
