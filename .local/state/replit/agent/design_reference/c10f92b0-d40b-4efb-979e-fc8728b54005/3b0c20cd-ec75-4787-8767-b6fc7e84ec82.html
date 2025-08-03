@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karadeniz Wellness Resort - Rezervasyon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D5A27',
+                        secondary: '#8B4513',
+                        accent: '#FFB347',
+                        warm: '#FFF8F0'
+                    },
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'body': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-warm font-body">
+    <!-- Header -->
+    <header class="bg-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-mountain text-primary text-3xl"></i>
+                    <div>
+                        <h1 class="font-display text-2xl font-bold text-primary">Karadeniz Wellness Resort</h1>
+                        <p class="text-secondary text-sm">Doğayla Buluşma Noktanız</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">
+                        <i class="fas fa-phone mr-2"></i>0462 XXX XX XX
+                    </a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">
+                        <i class="fas fa-envelope mr-2"></i>info@karadenizresort.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-64 md:h-80 overflow-hidden">
+        <!-- Serene mountain landscape with misty forests and distant peaks -->
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=800');">
+            <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        </div>
+        <div class="relative z-10 container mx-auto px-4 h-full flex items-center">
+            <div class="text-white max-w-2xl">
+                <h2 class="font-display text-4xl md:text-5xl font-bold mb-4">5 Günlük Kaçış Paketleri</h2>
+                <p class="text-xl md:text-2xl opacity-90">Doğanın kalbinde unutulmaz anılar yaratın</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="lg:flex lg:space-x-8">
+            <!-- Package Tabs and Content -->
+            <div class="lg:w-2/3">
+                <!-- Tab Navigation -->
+                <div class="bg-white rounded-t-xl shadow-lg">
+                    <div class="flex flex-wrap border-b border-gray-200">
+                        <button class="tab-button active px-4 py-3 text-sm md:text-base font-medium text-primary border-b-2 border-primary bg-primary/5" data-tab="wellness">
+                            <i class="fas fa-leaf mr-2"></i>Wellness
+                        </button>
+                        <button class="tab-button px-4 py-3 text-sm md:text-base font-medium text-gray-500 hover:text-primary transition-colors" data-tab="family">
+                            <i class="fas fa-family mr-2"></i>Aile
+                        </button>
+                        <button class="tab-button px-4 py-3 text-sm md:text-base font-medium text-gray-500 hover:text-primary transition-colors" data-tab="gastronomy">
+                            <i class="fas fa-utensils mr-2"></i>Gastronomi
+                        </button>
+                        <button class="tab-button px-4 py-3 text-sm md:text-base font-medium text-gray-500 hover:text-primary transition-colors" data-tab="adventure">
+                            <i class="fas fa-hiking mr-2"></i>Macera
+                        </button>
+                        <button class="tab-button px-4 py-3 text-sm md:text-base font-medium text-gray-500 hover:text-primary transition-colors" data-tab="art">
+                            <i class="fas fa-palette mr-2"></i>Sanat
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="bg-white rounded-b-xl shadow-lg">
+                    <!-- Wellness Package -->
+                    <div id="wellness" class="tab-content p-6">
+                        <div class="flex flex-col lg:flex-row lg:space-x-6">
+                            <div class="lg:w-1/2 mb-6 lg:mb-0">
+                                <h3 class="font-display text-2xl font-bold text-primary mb-4">Wellness Paketi</h3>
+                                <p class="text-gray-600 mb-4">Beden ve zihin dengenizi yeniden keşfedin. Doğayla iç içe meditasyon, yoga ve sessiz yürüyüşlerle huzura kavuşun.</p>
+                                
+                                <!-- Photo Gallery -->
+                                <div class="grid grid-cols-2 gap-2 mb-4">
+                                    <!-- Peaceful yoga session in a forest clearing with morning sunlight -->
+                                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Yoga in nature" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Meditation stones balanced on a peaceful lakeside with reflection -->
+                                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Meditation stones" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Spa wellness treatment setup with natural elements and candles -->
+                                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Spa treatment" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Healthy organic breakfast spread with fresh fruits and herbal tea -->
+                                    <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Organic breakfast" class="rounded-lg object-cover w-full h-32">
+                                </div>
+
+                                <div class="bg-primary/5 rounded-lg p-4">
+                                    <h4 class="font-semibold text-primary mb-2">Paket Fiyatı</h4>
+                                    <p class="text-2xl font-bold text-primary">15.000 TL <span class="text-sm font-normal text-gray-600">/ kişi / gece</span></p>
+                                </div>
+                            </div>
+                            
+                            <div class="lg:w-1/2">
+                                <h4 class="font-semibold text-lg text-primary mb-3">5 Günlük Program</h4>
+                                <div class="space-y-4">
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">1. Gün: Beden ve Zihin Dengelenme</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Sessiz Sisli Ilgaz Yürüyüşü + Meditasyon</li>
+                                            <li>• Organik Köy Kahvaltısı</li>
+                                            <li>• Sessiz Kitap Saati</li>
+                                            <li>• Kitap Takası ve Öykü Paylaşımı</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">2. Gün: Farkındalıkla Doğada Var Olmak</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Yoga & Nefes Atölyesi</li>
+                                            <li>• Orman Kahvaltısı</li>
+                                            <li>• Küre Dağları Fotoğraf Yürüyüşü</li>
+                                            <li>• Kalkan Balığı Sofrası</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">3. Gün: Doğadan Sofraya</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• El Yapımı Reçel Atölyesi</li>
+                                            <li>• Rüya Günlüğü Atölyesi</li>
+                                            <li>• Film Tartışma Grubu</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">4. Gün: Wellness ve Dinlenme</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Derin Seviye Yoga + Mindfulness</li>
+                                            <li>• Hamam ve Masaj Paketi</li>
+                                            <li>• Sessizlikli Akşam</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">5. Gün: Kültürel Entegrasyon</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Yavaş Pazar Gezisi</li>
+                                            <li>• Yerel Sanatçı ile Çay Saati</li>
+                                            <li>• Kilim Dokuma Gösterisi</li>
+                                            <li>• Teşekkür Seremonisi</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Family Package -->
+                    <div id="family" class="tab-content hidden p-6">
+                        <div class="flex flex-col lg:flex-row lg:space-x-6">
+                            <div class="lg:w-1/2 mb-6 lg:mb-0">
+                                <h3 class="font-display text-2xl font-bold text-primary mb-4">Aile Paketi</h3>
+                                <p class="text-gray-600 mb-4">Ailenizle birlikte unutulmaz anılar yaratın. Çocuklarınızla birlikte keyifli aktiviteler ve öğretici deneyimler.</p>
+                                
+                                <div class="grid grid-cols-2 gap-2 mb-4">
+                                    <!-- Family hiking together on a mountain trail with children laughing -->
+                                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Family hiking" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Children learning pottery making with clay and getting hands dirty -->
+                                    <img src="https://pixabay.com/get/gf93215a14873fa1101434886846e45f18ce32fb9f8e0e1814c27da4b0be0f5d139e1d40334afc7b46a99d73d4388d93649d437b787a2aa16e00773d95e6e99d6_1280.jpg" alt="Pottery making" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Family campfire scene with marshmallows and storytelling at night -->
+                                    <img src="https://pixabay.com/get/gac297da3ece35cf38c9004d164c91b8796efa81373b71fc2652d729cb35326fc92804e1055c72fa91b0c535197ef390bb7fa44863d317c97bae7c8f967e2e2d4_1280.jpg" alt="Campfire stories" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Fishing activity with parent teaching child by a peaceful lake -->
+                                    <img src="https://pixabay.com/get/g4d6ef98591347829b52b0e277b6081d32173377ed2b18b5d66b4df1132d84cf0cc1b03b5f50d0aeeb50b3dc487cdc59e35601381034c7798a6d26ac9de7c8d25_1280.jpg" alt="Family fishing" class="rounded-lg object-cover w-full h-32">
+                                </div>
+
+                                <div class="bg-primary/5 rounded-lg p-4">
+                                    <h4 class="font-semibold text-primary mb-2">Paket Fiyatı</h4>
+                                    <p class="text-2xl font-bold text-primary">15.000 TL <span class="text-sm font-normal text-gray-600">/ kişi / gece</span></p>
+                                </div>
+                            </div>
+                            
+                            <div class="lg:w-1/2">
+                                <h4 class="font-semibold text-lg text-primary mb-3">5 Günlük Program</h4>
+                                <div class="space-y-4">
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">1. Gün: Tanışma & Toprakla Buluşma</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Seramik Atölyesi (çocuk + ebeveyn)</li>
+                                            <li>• Organik Kahvaltı</li>
+                                            <li>• Köy Gezisi + Lavanta Bahçesi</li>
+                                            <li>• Kamp Ateşi Masalları</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">2. Gün: Balık ve Doğa</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Balıkçıyla Sabah Avı</li>
+                                            <li>• Balık Temizleme Atölyesi</li>
+                                            <li>• Orman Yürüyüşü + Botanik</li>
+                                            <li>• Aile Yemeği</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">3. Gün: Yayla Kültürü</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Yayla Gezisi</li>
+                                            <li>• Gözleme ve Yayla Kahvaltısı</li>
+                                            <li>• Hikâye Yazımı Atölyesi</li>
+                                            <li>• Yöresel Müzik Gecesi</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">4. Gün: Deniz Kültürü</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Denizcilik Sunumu</li>
+                                            <li>• Maket Tekne Boyama</li>
+                                            <li>• Bahçede Doğa Oyunları</li>
+                                            <li>• Canlı Müzik Eşliğinde Akşam</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">5. Gün: Üretim ve Kapanış</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Mutfak Atölyesi</li>
+                                            <li>• Aile Sertifika Töreni</li>
+                                            <li>• Su Ürünleri Pazarı</li>
+                                            <li>• Kapanış Çayı</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gastronomy Package -->
+                    <div id="gastronomy" class="tab-content hidden p-6">
+                        <div class="flex flex-col lg:flex-row lg:space-x-6">
+                            <div class="lg:w-1/2 mb-6 lg:mb-0">
+                                <h3 class="font-display text-2xl font-bold text-primary mb-4">Gastronomi Paketi</h3>
+                                <p class="text-gray-600 mb-4">Karadeniz'in benzersiz lezzetlerini keşfedin. Yerel balıklar, nokul ve geleneksel tariflerle unutulmaz bir gastronomi yolculuğu.</p>
+                                
+                                <div class="grid grid-cols-2 gap-2 mb-4">
+                                    <!-- Chef preparing traditional Turkish cuisine in a rustic kitchen -->
+                                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Traditional cooking" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Fresh seafood display with regional Black Sea fish varieties -->
+                                    <img src="https://pixabay.com/get/g8c899189793428fe02979e655a676e02750c6c862aa2df2d1de3ed057590698df99020e082c929d514b87507b5e1c4a9f60b62e37b5b0a4b7d9ac7d69327a2f4_1280.jpg" alt="Fresh seafood" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Turkish meze spread with various small dishes and raki glasses -->
+                                    <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHhwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Turkish meze" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Honey and jam making workshop with glass jars and natural ingredients -->
+                                    <img src="https://pixabay.com/get/g32930142ec75f666753a8d6274a74ace7a702383e19c95170152f87641cb04bec010c54dbad364fb8b05362a631de7844ea1647c430275fd464395e1d7ffb4c9_1280.jpg" alt="Honey workshop" class="rounded-lg object-cover w-full h-32">
+                                </div>
+
+                                <div class="bg-primary/5 rounded-lg p-4">
+                                    <h4 class="font-semibold text-primary mb-2">Paket Fiyatı</h4>
+                                    <p class="text-2xl font-bold text-primary">20.000 TL <span class="text-sm font-normal text-gray-600">/ kişi / gece</span></p>
+                                </div>
+                            </div>
+                            
+                            <div class="lg:w-1/2">
+                                <h4 class="font-semibold text-lg text-primary mb-3">5 Günlük Program</h4>
+                                <div class="space-y-4">
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">1. Gün: Av, Pişirme ve Tatlı-Tuzlu</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Balıkçı Teknesiyle Av</li>
+                                            <li>• Balık Temizleme ve Pişirme</li>
+                                            <li>• Tatlı-Tuzlu Deneyimi</li>
+                                            <li>• Yerel İçki Eşleşimi</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">2. Gün: Tatlının Kökeni</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Köy Kahvaltısı</li>
+                                            <li>• Nokul Yapım Atölyesi</li>
+                                            <li>• Sinop Gecesi (Rakı + Mezeler)</li>
+                                            <li>• Canlı Müzik</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">3. Gün: Doğadan Sofraya</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Reçel & Bal Atölyesi</li>
+                                            <li>• Erfelek Şelaleleri Turu</li>
+                                            <li>• Sinop Mantısı Gecesi</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">4. Gün: Fiyort ve Flora</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Hamsilos Fiyortu Turu</li>
+                                            <li>• Akliman Piknik</li>
+                                            <li>• Deniz Mahsulleri Gecesi</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">5. Gün: Gastronomi Finali</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Mini Gastronomi Konferansı</li>
+                                            <li>• Tekne Gezisi + Atıştırmalıklar</li>
+                                            <li>• Hediyelik Sunumu</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Adventure Package -->
+                    <div id="adventure" class="tab-content hidden p-6">
+                        <div class="flex flex-col lg:flex-row lg:space-x-6">
+                            <div class="lg:w-1/2 mb-6 lg:mb-0">
+                                <h3 class="font-display text-2xl font-bold text-primary mb-4">Macera Paketi</h3>
+                                <p class="text-gray-600 mb-4">Adrenalin tutkunları için tasarlanmış paket. Kaya tırmanışı, zip-line, kano ve 4x4 safari ile dolu heyecan verici 5 gün.</p>
+                                
+                                <div class="grid grid-cols-2 gap-2 mb-4">
+                                    <!-- Rock climbing on natural cliff face with safety equipment -->
+                                    <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Rock climbing" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Mountain biking through forest trails with dramatic scenery -->
+                                    <img src="https://pixabay.com/get/g904cf4c9e2056a8f079a75881f9c9878021969a6a21552fc014012da2f4acb00e9c4b30862c8e5965ea05a54c2ede7050025934fe8583a064fb6376acb8d797d_1280.jpg" alt="Mountain biking" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Whitewater rafting or canoeing on rushing river rapids -->
+                                    <img src="https://pixabay.com/get/gd1a1a5e6c64309d3ec4d7b195714aa3af73e05fd5048e13acc957c9cc65f38031d8a1a2240b71ddc3d5902e2efe9d59beb1ee93dab1b706fc4707ced2e6b3d5d_1280.jpg" alt="River rafting" class="rounded-lg object-cover w-full h-32">
+                                    <!-- 4x4 off-road vehicle navigating rugged mountain terrain -->
+                                    <img src="https://pixabay.com/get/gdac198e958d75104ab56021c9175ab1f02dad42926fe7202828362ce1fdaf81a47a10fe657eca829154004cf28439923b8a10246eacb2f305d031478ef822b08_1280.jpg" alt="4x4 safari" class="rounded-lg object-cover w-full h-32">
+                                </div>
+
+                                <div class="bg-primary/5 rounded-lg p-4">
+                                    <h4 class="font-semibold text-primary mb-2">Paket Fiyatı</h4>
+                                    <p class="text-2xl font-bold text-primary">18.000 TL <span class="text-sm font-normal text-gray-600">/ kişi / gece</span></p>
+                                </div>
+                            </div>
+                            
+                            <div class="lg:w-1/2">
+                                <h4 class="font-semibold text-lg text-primary mb-3">5 Günlük Program</h4>
+                                <div class="space-y-4">
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">1. Gün: Giriş & Derin Orman</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Derin Orman Trekkingi (10 km)</li>
+                                            <li>• Akgöl Kenarında Grup Aktiviteleri</li>
+                                            <li>• Kamp Ateşi + Yıldız Hikâyeleri</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">2. Gün: Adrenalin Günü</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Kaya Tırmanışı (Tam Ekipman)</li>
+                                            <li>• 200m Zip-Line</li>
+                                            <li>• Akliman Gece Pikniği</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">3. Gün: Su ve Pedal</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Kano & Nehir Gezisi (10 km)</li>
+                                            <li>• Mikro Bisiklet Turu</li>
+                                            <li>• Alabalık Tesisi Akşam Yemeği</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">4. Gün: Mağaralar ve Şelaleler</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• İnal Mağarası Keşfi</li>
+                                            <li>• Erfelek Şelalesi Tırmanışı</li>
+                                            <li>• Serbest Kamp Aktivitesi</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">5. Gün: Gökyüzü ve Safari</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Yıldız Gözlemi (Teleskoplu)</li>
+                                            <li>• 4x4 Arazi Safarisi</li>
+                                            <li>• Panorama Noktası Vedalaşması</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Art Package -->
+                    <div id="art" class="tab-content hidden p-6">
+                        <div class="flex flex-col lg:flex-row lg:space-x-6">
+                            <div class="lg:w-1/2 mb-6 lg:mb-0">
+                                <h3 class="font-display text-2xl font-bold text-primary mb-4">İlham ve Sanat Paketi</h3>
+                                <p class="text-gray-600 mb-4">Yaratıcılığınızı doğanın ilhamıyla birleştirin. Resim, müzik, şiir ve tasarım atölyeleriyle sanatsal yolculuğa çıkın.</p>
+                                
+                                <div class="grid grid-cols-2 gap-2 mb-4">
+                                    <!-- Artist painting landscape outdoors with easel and natural scenery -->
+                                    <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Outdoor painting" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Creative workshop with art supplies, brushes and colorful materials -->
+                                    <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Art workshop" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Musicians playing acoustic instruments in natural outdoor setting -->
+                                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Music session" class="rounded-lg object-cover w-full h-32">
+                                    <!-- Poetry or writing workshop with books and notebooks in inspiring environment -->
+                                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Writing workshop" class="rounded-lg object-cover w-full h-32">
+                                </div>
+
+                                <div class="bg-primary/5 rounded-lg p-4">
+                                    <h4 class="font-semibold text-primary mb-2">Paket Fiyatı</h4>
+                                    <p class="text-2xl font-bold text-primary">17.000 TL <span class="text-sm font-normal text-gray-600">/ kişi / gece</span></p>
+                                </div>
+                            </div>
+                            
+                            <div class="lg:w-1/2">
+                                <h4 class="font-semibold text-lg text-primary mb-3">5 Günlük Program</h4>
+                                <div class="space-y-4">
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">1. Gün: Doğa, Renk ve Ritim</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Lavanta Bahçesi Foto-Safari</li>
+                                            <li>• Açık Hava Resim Atölyesi</li>
+                                            <li>• Müzisyen Eşliğinde Çay Sohbeti</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">2. Gün: Zaman & Hafıza</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Sinop Kalesi Mimarlık Yürüyüşü</li>
+                                            <li>• Design Roundtable</li>
+                                            <li>• Şiir Dinletisi + Sessiz Yürüyüş</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">3. Gün: Yaratıcılık ve İfade</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Doğal Malzemelerle Heykel</li>
+                                            <li>• Müzik Kompozisyon Atölyesi</li>
+                                            <li>• Gece Fotoğrafçılığı</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">4. Gün: Kültür ve Gelenek</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Yerel Sanatçı Atölyesi</li>
+                                            <li>• Geleneksel El Sanatları</li>
+                                            <li>• Hikâye Anlatıcılığı</li>
+                                        </ul>
+                                    </div>
+                                    <div class="border-l-4 border-primary pl-4">
+                                        <h5 class="font-semibold text-gray-800">5. Gün: Paylaşım ve Sergi</h5>
+                                        <ul class="text-sm text-gray-600 mt-1 space-y-1">
+                                            <li>• Eser Sergi Hazırlığı</li>
+                                            <li>• Grup Performansı</li>
+                                            <li>• Kapanış Galeri Açılışı</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Booking Sidebar -->
+            <div class="lg:w-1/3 mt-8 lg:mt-0">
+                <div class="bg-white rounded-xl shadow-lg p-6 sticky top-4">
+                    <h3 class="font-display text-xl font-bold text-primary mb-4">Rezervasyon Yap</h3>
+                    
+                    <!-- Check-in Date -->
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Giriş Tarihi</label>
+                        <input type="date" id="checkinDate" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+
+                    <!-- Check-out Date (Auto-calculated) -->
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Çıkış Tarihi</label>
+                        <input type="date" id="checkoutDate" class="w-full px-3 py-2 border border-gray-300 rounded-lg bg-gray-50" readonly>
+                        <p class="text-xs text-gray-500 mt-1">Otomatik olarak 6. gün hesaplanır</p>
+                    </div>
+
+                    <!-- Guest Count -->
+                    <div class="mb-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Yetişkin</label>
+                                <div class="flex items-center border border-gray-300 rounded-lg">
+                                    <button type="button" id="adultMinus" class="px-3 py-2 text-gray-600 hover:text-primary">-</button>
+                                    <input type="number" id="adultCount" class="flex-1 text-center border-none focus:ring-0" value="1" min="1" readonly>
+                                    <button type="button" id="adultPlus" class="px-3 py-2 text-gray-600 hover:text-primary">+</button>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Çocuk</label>
+                                <div class="flex items-center border border-gray-300 rounded-lg">
+                                    <button type="button" id="childMinus" class="px-3 py-2 text-gray-600 hover:text-primary">-</button>
+                                    <input type="number" id="childCount" class="flex-1 text-center border-none focus:ring-0" value="0" min="0" readonly>
+                                    <button type="button" id="childPlus" class="px-3 py-2 text-gray-600 hover:text-primary">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Price Calculation -->
+                    <div class="bg-gray-50 rounded-lg p-4 mb-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-sm text-gray-600">Seçili Paket:</span>
+                            <span class="font-medium" id="selectedPackage">Wellness</span>
+                        </div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-sm text-gray-600">Gecelik Fiyat:</span>
+                            <span class="font-medium" id="nightlyRate">15.000 TL</span>
+                        </div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-sm text-gray-600">Toplam Kişi:</span>
+                            <span class="font-medium" id="totalGuests">1</span>
+                        </div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-sm text-gray-600">Gece Sayısı:</span>
+                            <span class="font-medium">5</span>
+                        </div>
+                        <hr class="my-2">
+                        <div class="flex justify-between items-center">
+                            <span class="font-semibold text-primary">Toplam Tutar:</span>
+                            <span class="font-bold text-xl text-primary" id="totalPrice">75.000 TL</span>
+                        </div>
+                    </div>
+
+                    <!-- Book Button -->
+                    <button class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors mb-4" onclick="selectRoom()">
+                        Oda Seç
+                    </button>
+
+                    <!-- Contact Info -->
+                    <div class="text-center text-sm text-gray-600">
+                        <p class="mb-1">Sorularınız için:</p>
+                        <p class="font-medium text-primary">0462 XXX XX XX</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="font-display text-xl font-bold mb-4">Karadeniz Wellness Resort</h4>
+                    <p class="text-green-100">Doğanın kalbinde huzur ve sağlık dolu tatil deneyimi</p>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">İletişim</h5>
+                    <div class="space-y-2 text-green-100">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Sinop, Karadeniz</p>
+                        <p><i class="fas fa-phone mr-2"></i>0462 XXX XX XX</p>
+                        <p><i class="fas fa-envelope mr-2"></i>info@karadenizresort.com</p>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Paketler</h5>
+                    <ul class="space-y-2 text-green-100">
+                        <li>Wellness Paketi</li>
+                        <li>Aile Paketi</li>
+                        <li>Gastronomi Paketi</li>
+                        <li>Macera Paketi</li>
+                        <li>Sanat Paketi</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Sosyal Medya</h5>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-green-100 hover:text-white text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-green-100 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-green-100 hover:text-white text-xl"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-green-800 mt-8 pt-8 text-center text-green-100">
+                <p>&copy; 2024 Karadeniz Wellness Resort. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // Package data
+            const packages = {
+                wellness: { name: 'Wellness', price: 15000 },
+                family: { name: 'Aile', price: 15000 },
+                gastronomy: { name: 'Gastronomi', price: 20000 },
+                adventure: { name: 'Macera', price: 18000 },
+                art: { name: 'Sanat', price: 17000 }
+            };
+
+            let currentPackage = 'wellness';
+            let adultCount = 1;
+            let childCount = 0;
+
+            // DOM elements
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+            const checkinDateInput = document.getElementById('checkinDate');
+            const checkoutDateInput = document.getElementById('checkoutDate');
+            const adultCountInput = document.getElementById('adultCount');
+            const childCountInput = document.getElementById('childCount');
+            const adultMinusBtn = document.getElementById('adultMinus');
+            const adultPlusBtn = document.getElementById('adultPlus');
+            const childMinusBtn = document.getElementById('childMinus');
+            const childPlusBtn = document.getElementById('childPlus');
+
+            // Set minimum date to today
+            const today = new Date().toISOString().split('T')[0];
+            checkinDateInput.setAttribute('min', today);
+
+            // Tab switching
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const tabId = this.getAttribute('data-tab');
+                    
+                    // Update active tab
+                    tabButtons.forEach(btn => {
+                        btn.classList.remove('active', 'text-primary', 'border-b-2', 'border-primary', 'bg-primary/5');
+                        btn.classList.add('text-gray-500');
+                    });
+                    this.classList.add('active', 'text-primary', 'border-b-2', 'border-primary', 'bg-primary/5');
+                    this.classList.remove('text-gray-500');
+
+                    // Show/hide content
+                    tabContents.forEach(content => {
+                        content.classList.add('hidden');
+                    });
+                    document.getElementById(tabId).classList.remove('hidden');
+
+                    // Update current package
+                    currentPackage = tabId;
+                    updatePrice();
+                });
+            });
+
+            // Date handling
+            checkinDateInput.addEventListener('change', function() {
+                if (this.value) {
+                    const checkinDate = new Date(this.value);
+                    const checkoutDate = new Date(checkinDate);
+                    checkoutDate.setDate(checkoutDate.getDate() + 6);
+                    
+                    checkoutDateInput.value = checkoutDate.toISOString().split('T')[0];
+                }
+            });
+
+            // Guest count handlers
+            adultPlusBtn.addEventListener('click', function() {
+                adultCount++;
+                adultCountInput.value = adultCount;
+                updatePrice();
+            });
+
+            adultMinusBtn.addEventListener('click', function() {
+                if (adultCount > 1) {
+                    adultCount--;
+                    adultCountInput.value = adultCount;
+                    updatePrice();
+                }
+            });
+
+            childPlusBtn.addEventListener('click', function() {
+                childCount++;
+                childCountInput.value = childCount;
+                updatePrice();
+            });
+
+            childMinusBtn.addEventListener('click', function() {
+                if (childCount > 0) {
+                    childCount--;
+                    childCountInput.value = childCount;
+                    updatePrice();
+                }
+            });
+
+            // Price calculation
+            function updatePrice() {
+                const packageData = packages[currentPackage];
+                const totalGuests = adultCount + childCount;
+                const totalPrice = packageData.price * totalGuests * 5; // 5 nights
+
+                document.getElementById('selectedPackage').textContent = packageData.name;
+                document.getElementById('nightlyRate').textContent = packageData.price.toLocaleString('tr-TR') + ' TL';
+                document.getElementById('totalGuests').textContent = totalGuests;
+                document.getElementById('totalPrice').textContent = totalPrice.toLocaleString('tr-TR') + ' TL';
+            }
+
+            // Room selection function
+            window.selectRoom = function() {
+                if (!checkinDateInput.value) {
+                    alert('Lütfen giriş tarihini seçiniz.');
+                    return;
+                }
+
+                const packageData = packages[currentPackage];
+                const totalGuests = adultCount + childCount;
+                const totalPrice = packageData.price * totalGuests * 5;
+
+                const bookingData = {
+                    package: packageData.name,
+                    checkin: checkinDateInput.value,
+                    checkout: checkoutDateInput.value,
+                    adults: adultCount,
+                    children: childCount,
+                    totalPrice: totalPrice
+                };
+
+                // TODO: Implement room selection logic and booking process
+                alert(`Rezervasyon Özeti:\n\nPaket: ${bookingData.package}\nGiriş: ${bookingData.checkin}\nÇıkış: ${bookingData.checkout}\nYetişkin: ${bookingData.adults}\nÇocuk: ${bookingData.children}\nToplam: ${totalPrice.toLocaleString('tr-TR')} TL\n\nOda seçimi için rezervasyon sistemine yönlendiriliyorsunuz...`);
+            };
+
+            // Initialize
+            updatePrice();
+        })();
+    </script>
+</body>
+</html>
