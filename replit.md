@@ -9,7 +9,8 @@ This is a full-stack hotel reservation system for Sinop Mola Otel, a Turkish hot
 - ✓ Implemented complete reservation system with 5 vacation packages
 - ✓ Added authentic Sinop harbor photo as hero background image
 - ✓ Updated Wellness package with authentic yoga in lavender field photo
-- ✓ Updated Family package with authentic family walking photo
+- ✓ Updated Family package with authentic family walking photo  
+- ✓ Updated Gastronomy package with authentic Sinop mantısı photo
 - ✓ Modified photo gallery to show single image per package (larger display)
 - ✓ All packages feature accurate pricing and detailed 5-day programs
 
