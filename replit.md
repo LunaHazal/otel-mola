@@ -11,6 +11,7 @@ This is a full-stack hotel reservation system for Sinop Mola Otel, a Turkish hot
 - ✓ Updated Wellness package with authentic yoga in lavender field photo
 - ✓ Updated Family package with authentic family walking photo  
 - ✓ Updated Gastronomy package with authentic Sinop mantısı photo
+- ✓ Updated Adventure package with authentic Erfelek waterfalls climbing photo
 - ✓ Modified photo gallery to show single image per package (larger display)
 - ✓ All packages feature accurate pricing and detailed 5-day programs
 

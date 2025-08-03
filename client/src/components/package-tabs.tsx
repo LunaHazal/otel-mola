@@ -3,6 +3,7 @@ import { packages } from "@/lib/packages";
 import wellnessImg from "@/assets/2019-HAZIRANN-PARENDE__1754236839677.jpg";
 import familyImg from "@/assets/iStock-623616116_1754237019403.jpg";
 import gastronomyImg from "@/assets/sinop-mantisi-cevizli-manti-yogurtlu-manti2_1754237089742.jpg";
+import adventureImg from "@/assets/dagcilar-erfelek-tatlica-selaleleri-nde-tirmanis-yapti_1754237155001.jpg";
 
 interface PackageTabsProps {
   currentPackage: string;
@@ -76,6 +77,7 @@ export default function PackageTabs({ currentPackage, onPackageChange, onSelectR
                 currentPackageInfo.id === 'wellness' ? wellnessImg :
                 currentPackageInfo.id === 'family' ? familyImg :
                 currentPackageInfo.id === 'gastronomy' ? gastronomyImg :
+                currentPackageInfo.id === 'adventure' ? adventureImg :
                 currentPackageInfo.images[0]
               }
               alt={`${currentPackageInfo.name} görsel`}
